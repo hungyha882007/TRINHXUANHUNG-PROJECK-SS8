@@ -1,0 +1,35 @@
+*{
+    padding :0;
+    margin :0;
+    box-sizing:border-box;
+
+}
+body{
+    font-family: Arial, sans-serif;
+}
+.header{
+    text-align: center;
+    background-color: #0ea5e9 ;
+    padding : 40px 20px ;
+
+}
+.header h1{
+    color:white;
+
+}
+.header p{
+    color:white; 
+    padding :20px;
+}
+.menu{
+    text-align: center;
+    background-color : #e0f2fe;
+   padding : 15px 0 ;
+    margin : 12px 0 ;
+}
+.menu a{
+    color :#0369a1;
+    text-decoration-line: none;
+    
+    
+}
